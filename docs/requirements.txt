@@ -2,5 +2,5 @@ sphinx==9.2.0
 furo==2025.12.19
 sphinx-toolbox==4.4.0
 # CVE floors for transitive deps (OSV: PYSEC-2026-1374/1375, PYSEC-2026-215)
-filelock>=3.20.3
+filelock>=4.3.0
 idna>=3.15
